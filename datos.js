@@ -33,11 +33,11 @@ const REGALO = {
     { caja: 'a', foto: 'fotos/cucha.jpg',    foco: '40% 20%', texto: 'Mi Cucha.', alt: 'Daniela con chaqueta beige frente al espejo' },
     { caja: 'b', foto: 'fotos/iglesia.jpg',  foco: '50% 60%', texto: '13 de abril de 2024: nosotros cuatro, ante Dios.', alt: 'La familia en la iglesia el día de la boda' },
     { caja: 'd', foto: 'fotos/caras.jpg',    foco: '40% 45%', texto: 'Mi plan favorito: ustedes, haciendo caras.', alt: 'La familia haciendo caras en un restaurante' },
-    { caja: 'c', foto: 'fotos/treinta.jpg',  foco: '65% 30%', texto: 'Tus 30, con velas flotando y un beso.', alt: 'Daniela con su torta de 30 años' },
+    { caja: 'c', foto: 'fotos/treinta.jpg',  foco: '65% 30%', texto: 'Tus 30: una nueva versión de ti, más bella y más sabia que nunca.', alt: 'Daniela con su torta de 30 años' },
     { caja: 'c', foto: 'fotos/boda.jpg',     foco: '65% 40%', texto: 'Los mejores invitados de nuestra boda.', alt: 'La familia en el sofá durante la fiesta de boda' },
-    { caja: 'd', foto: 'fotos/espejo.jpg',   foco: '45% 20%', texto: 'Hasta en un probador te ves hermosa.', alt: 'Daniela con blusa plateada en un probador' },
-    { caja: 'b', foto: 'fotos/comunion.jpg', foco: '60% 40%', texto: 'La primera comunión de nuestros hijos.', alt: 'La familia con el sacerdote en la primera comunión' },
-    { caja: 'a', foto: 'fotos/navidad.jpg',  foco: '35% 30%', texto: 'Jhon, Danny, Juanes y Guada. Mi hogar.', alt: 'La familia con sacos navideños junto al árbol' }
+    { caja: 'd', foto: 'fotos/espejo.jpg',   foco: '45% 20%', texto: 'Yo solo soy un gran admirador de tu belleza.', alt: 'Daniela con blusa plateada en un probador' },
+    { caja: 'b', foto: 'fotos/comunion.jpg', foco: '60% 40%', texto: 'El día que nuestros hijos recibieron a Jesús por primera vez. Gracias por llevarlos de la mano hasta Él.', alt: 'La familia con el sacerdote en la primera comunión' },
+    { caja: 'a', foto: 'fotos/navidad.jpg',  foco: '35% 30%', texto: 'Para recordar siempre lo más importante: somos una familia.', alt: 'La familia con sacos navideños junto al árbol' }
   ],
 
   /* Aparece al abrir los ocho */
