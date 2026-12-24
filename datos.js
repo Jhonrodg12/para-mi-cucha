@@ -68,7 +68,7 @@ const REGALO = {
       'en la fe que caminamos juntos.',
       'Si me dieran a escoger mil veces, mil veces serías tú.'
     ],
-    nota: 'Se llama «Mi corazón encantado».'
+    nota: 'Se llama «Mi corazón encantado», y tiene una estrofa que define lo que siento por ti.'
   },
 
   camino: {

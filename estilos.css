@@ -134,7 +134,7 @@ dialog::backdrop{background:#1a0910}
 #cancion{text-align:center;padding-bottom:40px}
 #cancion h2{max-width:13em;margin:0 auto 40px;color:var(--champagne)}
 #versos{font:italic 450 clamp(23px,3.4vw,34px)/1.42 var(--titulo);max-width:30em;margin:0 auto 44px;display:grid;gap:.5em;text-wrap:balance}
-.nota{margin-top:14px;font-size:17px}
+.nota{margin:14px auto 0;font-size:21px;max-width:24em;text-wrap:balance}
 
 /* ---------- Camino ---------- */
 #pasos{list-style:none;padding:0;margin:64px auto 0;max-width:1120px;position:relative;--p:0}
