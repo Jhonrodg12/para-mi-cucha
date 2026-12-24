@@ -59,13 +59,18 @@ const REGALO = {
     firma: 'Jhon'
   },
 
-  /* Cada línea de la dedicatoria va entre comillas */
+  /* Cada línea de la dedicatoria va entre comillas. Una línea vacía separa estrofas */
   cancion: {
     titulo: 'Hay una canción que dice lo que te amo',
     versos: [
       'Te amo en lo grande y en lo de todos los días:',
       'en la mesa servida, en la risa de los niños,',
       'en la fe que caminamos juntos.',
+      '',
+      'A tu lado descanso,',
+      'a tu lado encuentro el rumbo,',
+      'y todo lo que sueño lleva tu nombre.',
+      '',
       'Si me dieran a escoger mil veces, mil veces serías tú.'
     ],
     nota: 'Se llama «Mi corazón encantado», y tiene una estrofa que define lo que siento por ti.'
